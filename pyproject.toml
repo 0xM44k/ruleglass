@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ruleglass"
+version = "0.7.1"
+description = "Offline analyser and packet tracer for iptables and nftables rulesets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+ruleglass = "ruleglass.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
